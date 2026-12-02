@@ -1,0 +1,17 @@
+# Archives (exceeds GitHub 100MB limit)
+*.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment & OS files
+.env
+.venv/
+venv/
+.DS_Store
+Thumbs.db

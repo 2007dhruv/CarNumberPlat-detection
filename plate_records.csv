@@ -1,0 +1,3 @@
+Timestamp,Plate_Number,Source_File,Crop_File,Coordinates
+2026-11-17 16:03:00,UNRECOGNIZED,car1.jpg,detected_crops\crop_20261117_160300.jpg,"138,329,250,367"
+2026-11-17 16:21:26,L4020749,car2.jpg,detected_crops\crop_20261117_162126.jpg,"130,299,236,334"
