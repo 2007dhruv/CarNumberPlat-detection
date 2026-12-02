@@ -9,6 +9,9 @@ __pycache__/
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
+# Ultralytics cache
+*.cache
+
 # Environment & OS files
 .env
 .venv/
